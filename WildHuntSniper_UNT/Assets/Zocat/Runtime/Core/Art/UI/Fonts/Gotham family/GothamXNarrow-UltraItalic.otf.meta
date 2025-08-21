@@ -1,0 +1,25 @@
+fileFormatVersion: 2
+guid: 60d8bc593311c431c8dd12cf89a7562b
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Gotham XNarrow
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 30816638f9a384756999adb04b7d041c, type: 3}
+  - {fileID: 12800000, guid: bb90f490a0d052d4585a52fc7fc38dc8, type: 3}
+  - {fileID: 12800000, guid: 58627d9a45af34f52b6981a5cbf45616, type: 3}
+  - {fileID: 12800000, guid: 5d515ac6752ef408bb662d934383c5e6, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

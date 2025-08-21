@@ -1,0 +1,22 @@
+fileFormatVersion: 2
+guid: ae3a8c8cecdbf6a4789af4161c903605
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Karikatura
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 9ace8d255cc57c342b05e3b36a44392c, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

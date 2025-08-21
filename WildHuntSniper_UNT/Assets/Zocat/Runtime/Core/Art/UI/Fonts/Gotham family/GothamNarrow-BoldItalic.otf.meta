@@ -1,0 +1,26 @@
+fileFormatVersion: 2
+guid: 5310256f2b1d04655a91086715bdc3b2
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Gotham Narrow
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 4e09c026b4851184bbdd0371869e72a4, type: 3}
+  - {fileID: 12800000, guid: b2785c71b2ead46a28c0f6a273d6a1a6, type: 3}
+  - {fileID: 12800000, guid: 139b53398af854b0d8cd9409762ea829, type: 3}
+  - {fileID: 12800000, guid: 43867ca95090644fe96e454b0cedcc0d, type: 3}
+  - {fileID: 12800000, guid: 2038d17dd05b9f344ab3dea3b5ffc498, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
